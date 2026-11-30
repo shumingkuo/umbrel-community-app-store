@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: Game
 name: Minecraft
-version: "2026.11.6"
+version: "2026.11.7"
 tagline: Run a Minecraft server and play with friends anytime, anywhere.
 icon: https://raw.githubusercontent.com/shumingkuo/umbrel-community-app-store/main/hsukuo-minecraft/logo.svg
 description: >-
@@ -25,9 +25,10 @@ description: >-
 
 releaseNotes: >-
   This update includes:
+    - Update ViaVersion plugin from 5.12.2 to 5.12.3
     - Refresh `itzg/minecraft-server:java25` image digest
-    - Previous digest: `sha256:e528e38848e1456d683a60c624ce2b1a5ae15d1b221d368108fa05853388285a`
-    - New digest: `sha256:dc15f05423064860968043de873316dbd0c027a7d9c8354826229d7c20dd4619`
+    - Previous digest: `sha256:dc15f05423064860968043de873316dbd0c027a7d9c8354826229d7c20dd4619`
+    - New digest: `sha256:f4375fbbc3e5f797c394856739ea664442d2b5c647470d2c9c7735a96406f8d3`
 developer: Mojang AB
 website: https://www.minecraft.net
 dependencies: []

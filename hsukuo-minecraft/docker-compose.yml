@@ -1,6 +1,6 @@
 services:
   server:
-    image: itzg/minecraft-server:java25@sha256:f4375fbbc3e5f797c394856739ea664442d2b5c647470d2c9c7735a96406f8d3
+    image: itzg/minecraft-server:java25@sha256:b660e538bf8b25ea4a2608d667fab21e11c381cba66c85477bb466191b90f620
     restart: on-failure
     user: '1000:1000'
     environment:

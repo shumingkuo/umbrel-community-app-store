@@ -1,12 +1,12 @@
 services:
   server:
-    image: itzg/minecraft-server:java25@sha256:b660e538bf8b25ea4a2608d667fab21e11c381cba66c85477bb466191b90f620
+    image: itzg/minecraft-server:java25@sha256:045e9d2cf555c0b1d06eec8b9e5831886f3f711403ca89367dd8c910644abbe4
     restart: on-failure
     user: '1000:1000'
     environment:
       EULA: "TRUE"
       TYPE: "PAPER"
-      VERSION: "26.3"
+      VERSION: "26.4"
       SEED: "-5448382977646654394"
       RCON_CMDS_STARTUP:  |-
         /gamerule mobGriefing false
@@ -14,7 +14,7 @@ services:
       PLUGINS: |
         https://download.geysermc.org/v2/projects/geyser/versions/latest/builds/latest/downloads/spigot
         https://download.geysermc.org/v2/projects/floodgate/versions/latest/builds/latest/downloads/spigot
-        https://github.com/ViaVersion/ViaVersion/releases/download/5.12.3/ViaVersion-5.12.3.jar
+        https://github.com/ViaVersion/ViaVersion/releases/download/5.13.2/ViaVersion-5.13.2.jar
     ports:
       - 35565:25565/tcp
       - 29132:19132/tcp

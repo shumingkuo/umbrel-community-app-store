@@ -114,6 +114,8 @@ jobs:
       - name: Enable auto-merge
         if: env.CHANGED == 'true' && env.PR_NUMBER != ''
         run: |
+          sleep 60s
+          
           gh pr merge "minecraft-update-${{ github.run_id }}" \
             --auto \
             --squash

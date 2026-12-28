@@ -1,12 +1,12 @@
 services:
   server:
-    image: itzg/minecraft-server:java25@sha256:045e9d2cf555c0b1d06eec8b9e5831886f3f711403ca89367dd8c910644abbe4
+    image: itzg/minecraft-server:java25@sha256:4f89881b79a977bd64c1eb1a432bdd709a6218c024c4d89a1c9251018bab948e
     restart: on-failure
     user: '1000:1000'
     environment:
       EULA: "TRUE"
       TYPE: "PAPER"
-      VERSION: "26.4"
+      VERSION: "26.4.1"
       SEED: "-5448382977646654394"
       RCON_CMDS_STARTUP:  |-
         /gamerule mobGriefing false
